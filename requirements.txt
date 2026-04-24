@@ -1,0 +1,35 @@
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# LangChain Ecosystem
+langchain==0.3.25
+langchain-openai==0.2.14
+langchain-community==0.3.24
+langchain-text-splitters==0.3.8
+
+# Vector Store
+faiss-cpu==1.9.0.post1
+
+# OpenAI
+openai>=1.51.0
+
+# Document Loaders
+pypdf>=4.3.1
+# NOTE: 'unstructured' is intentionally excluded — heavyweight dependency (spacy, numba).
+# Markdown and plain text are handled via TextLoader (native LangChain).
+# For DOCX/HTML support in production, add: python-docx, beautifulsoup4
+
+# Config & Validation
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# Utilities
+python-multipart>=0.0.12
+aiofiles>=24.1.0
+httpx>=0.27.2
+
+# Testing
+pytest>=8.3.3
+pytest-asyncio>=0.24.0

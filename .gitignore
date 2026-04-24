@@ -1,0 +1,34 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Vector Store (large binary files)
+app/data/vector_store/*.faiss
+app/data/vector_store/*.pkl
+
+# Raw documents (may contain sensitive enterprise data)
+app/data/raw_docs/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

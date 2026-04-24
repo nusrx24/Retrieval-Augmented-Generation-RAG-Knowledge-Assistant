@@ -1,0 +1,14 @@
+# Normalize line endings for all text files to LF on commit
+* text=auto eol=lf
+
+# Explicitly declare Python files
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.ini text eol=lf
+*.example text eol=lf
+
+# Binary files — do not touch
+*.faiss binary
+*.pkl binary
+*.whl binary
